@@ -1,0 +1,3 @@
+(lazy-make-configulation
+  (task "clean" ()
+    "rm -f app hello.o main.o"))

@@ -1,0 +1,12 @@
+lua: 
+	lua script.lua
+
+cc: 
+	g++ prog.cc
+
+block2: 
+	echo block2
+
+block1: 
+	echo block1
+

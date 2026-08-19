@@ -1,0 +1,6 @@
+clean: 
+	rm -f sample
+
+sample: sample.c
+	gcc -o sample sample.c
+

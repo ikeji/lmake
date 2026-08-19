@@ -1,0 +1,6 @@
+build: 
+	echo build from b
+
+build: 
+	echo build from a
+

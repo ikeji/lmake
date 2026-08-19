@@ -1,0 +1,45 @@
+test_TEST_VALIDATE: generate.cpp
+	g++ -g -DTEST_VALIDATE -o test_TEST_VALIDATE generate.cpp
+	./test_TEST_VALIDATE
+
+test_TEST_IS_SAME_BOARD: generate.cpp
+	g++ -g -DTEST_IS_SAME_BOARD -o test_TEST_IS_SAME_BOARD generate.cpp
+	./test_TEST_IS_SAME_BOARD
+
+test_TEST_TURN_BOARD: generate.cpp
+	g++ -g -DTEST_TURN_BOARD -o test_TEST_TURN_BOARD generate.cpp
+	./test_TEST_TURN_BOARD
+
+test_TEST_ROTATE_BOARD: generate.cpp
+	g++ -g -DTEST_ROTATE_BOARD -o test_TEST_ROTATE_BOARD generate.cpp
+	./test_TEST_ROTATE_BOARD
+
+test_SIMPLE_GENERATE: generate.cpp
+	g++ -g -DSIMPLE_GENERATE -o test_SIMPLE_GENERATE generate.cpp
+	./test_SIMPLE_GENERATE
+
+test_TEST_SHUFFLED_PIECES: generate.cpp
+	g++ -g -DTEST_SHUFFLED_PIECES -o test_TEST_SHUFFLED_PIECES generate.cpp
+	./test_TEST_SHUFFLED_PIECES
+
+test_TEST_PIECES: generate.cpp
+	g++ -g -DTEST_PIECES -o test_TEST_PIECES generate.cpp
+	./test_TEST_PIECES
+
+test_TEST_TURN: generate.cpp
+	g++ -g -DTEST_TURN -o test_TEST_TURN generate.cpp
+	./test_TEST_TURN
+
+test_TEST_DUMP_PIECE: generate.cpp
+	g++ -g -DTEST_DUMP_PIECE -o test_TEST_DUMP_PIECE generate.cpp
+	./test_TEST_DUMP_PIECE
+
+clean: 
+	rm -f generate test_*
+
+generate: generate.cpp
+	g++ -O3 -o generate generate.cpp
+
+default: generate
+	./generate
+

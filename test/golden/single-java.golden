@@ -1,0 +1,9 @@
+clean-java: 
+	rm -f *.class
+
+sample.class: sample.java
+	javac sample.java
+
+default-java: sample.class
+	java sample
+
